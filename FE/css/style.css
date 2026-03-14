@@ -1,0 +1,317 @@
+:root {
+  --oj-primary: #7a1f1f;
+  --oj-primary-dark: #5a1313;
+  --oj-accent: #f4b400;
+  --oj-bg: #f4f6fb;
+  --oj-surface: #ffffff;
+  --oj-border: #dfe3eb;
+  --oj-text: #1f2937;
+  --oj-muted: #6b7280;
+  --oj-success: #198754;
+  --oj-danger: #dc3545;
+  --oj-warning: #fd7e14;
+  --oj-info: #0d6efd;
+}
+
+/* Bootstrap 5 utility compatibility on top of Bootstrap 4.5 */
+.display-5 {
+  font-size: 2.65rem;
+  font-weight: 300;
+  line-height: 1.2;
+}
+
+.fw-bold {
+  font-weight: 700 !important;
+}
+
+.fw-semibold {
+  font-weight: 600 !important;
+}
+
+.fs-5 {
+  font-size: 1.25rem !important;
+}
+
+.text-end {
+  text-align: right !important;
+}
+
+.rounded-4 {
+  border-radius: 0.8rem !important;
+}
+
+.d-grid {
+  display: grid !important;
+}
+
+.gap-2 {
+  gap: 0.5rem !important;
+}
+
+.gap-3 {
+  gap: 1rem !important;
+}
+
+.gap-4 {
+  gap: 1.5rem !important;
+}
+
+.row.g-3 > [class*="col-"],
+.row.g-3 > [class^="col"] {
+  padding-bottom: 1rem;
+}
+
+.row.g-4 > [class*="col-"],
+.row.g-4 > [class^="col"] {
+  padding-bottom: 1.5rem;
+}
+
+body {
+  background:
+    radial-gradient(circle at top right, rgba(244, 180, 0, 0.12), transparent 22rem),
+    linear-gradient(180deg, #f9fafc 0%, #eef2f8 100%);
+  color: var(--oj-text);
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+.login-shell {
+  min-height: 100vh;
+}
+
+.login-hero {
+  background: linear-gradient(135deg, rgba(122, 31, 31, 0.95), rgba(57, 12, 12, 0.95));
+  color: #fff;
+  position: relative;
+  overflow: hidden;
+}
+
+.login-hero::after {
+  background: radial-gradient(circle, rgba(244, 180, 0, 0.25) 0%, transparent 60%);
+  content: "";
+  height: 24rem;
+  position: absolute;
+  right: -6rem;
+  top: -4rem;
+  width: 24rem;
+}
+
+.brand-chip {
+  align-items: center;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  border-radius: 999px;
+  display: inline-flex;
+  gap: 0.6rem;
+  padding: 0.55rem 0.95rem;
+}
+
+.oj-card {
+  background: var(--oj-surface);
+  border: 1px solid rgba(223, 227, 235, 0.8);
+  border-radius: 1.2rem;
+  box-shadow: 0 18px 45px rgba(15, 23, 42, 0.08);
+}
+
+.oj-navbar {
+  backdrop-filter: blur(10px);
+  background: rgba(255, 255, 255, 0.88);
+  border-bottom: 1px solid rgba(223, 227, 235, 0.9);
+}
+
+.oj-logo-mark {
+  align-items: center;
+  background: linear-gradient(135deg, var(--oj-primary), var(--oj-primary-dark));
+  border-radius: 0.9rem;
+  color: #fff;
+  display: inline-flex;
+  font-size: 1.1rem;
+  height: 2.7rem;
+  justify-content: center;
+  width: 2.7rem;
+}
+
+.oj-sidebar {
+  background: rgba(255, 255, 255, 0.88);
+  border: 1px solid rgba(223, 227, 235, 0.85);
+  border-radius: 1.25rem;
+  padding: 1rem;
+  position: sticky;
+  top: 5.6rem;
+}
+
+.oj-sidebar-link {
+  align-items: center;
+  border-radius: 0.9rem;
+  color: var(--oj-text);
+  display: flex;
+  gap: 0.85rem;
+  padding: 0.85rem 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.oj-sidebar-links {
+  display: grid;
+  gap: 0.5rem;
+}
+
+.oj-sidebar-link:hover {
+  background: rgba(122, 31, 31, 0.08);
+  color: var(--oj-primary);
+}
+
+.oj-sidebar-link.active {
+  background: linear-gradient(135deg, rgba(122, 31, 31, 0.12), rgba(244, 180, 0, 0.16));
+  color: var(--oj-primary);
+  font-weight: 600;
+}
+
+.oj-stat-card {
+  background: linear-gradient(180deg, rgba(255, 255, 255, 0.95), rgba(249, 250, 252, 0.95));
+  border: 1px solid rgba(223, 227, 235, 0.9);
+  border-radius: 1rem;
+  padding: 1.15rem;
+}
+
+.oj-stat-label {
+  color: var(--oj-muted);
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.oj-stat-value {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.oj-status {
+  border-radius: 999px;
+  font-weight: 600;
+  padding: 0.45rem 0.75rem;
+}
+
+.oj-status.accepted {
+  background: rgba(25, 135, 84, 0.14);
+  color: var(--oj-success);
+}
+
+.oj-status.wrong-answer {
+  background: rgba(220, 53, 69, 0.12);
+  color: var(--oj-danger);
+}
+
+.oj-status.time-limit-exceeded {
+  background: rgba(253, 126, 20, 0.12);
+  color: var(--oj-warning);
+}
+
+.oj-status.runtime-error {
+  background: rgba(13, 110, 253, 0.12);
+  color: var(--oj-info);
+}
+
+.oj-status.unsolved {
+  background: rgba(108, 117, 125, 0.12);
+  color: #5c636a;
+}
+
+.oj-difficulty {
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  padding: 0.45rem 0.7rem;
+  text-transform: uppercase;
+}
+
+.oj-difficulty.easy {
+  background: rgba(25, 135, 84, 0.12);
+  color: var(--oj-success);
+}
+
+.oj-difficulty.medium {
+  background: rgba(255, 193, 7, 0.18);
+  color: #9a6700;
+}
+
+.oj-difficulty.hard {
+  background: rgba(220, 53, 69, 0.12);
+  color: var(--oj-danger);
+}
+
+.oj-table thead th {
+  background: #f8fafc;
+  color: var(--oj-muted);
+  font-size: 0.84rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.oj-rank-pill {
+  align-items: center;
+  background: linear-gradient(135deg, rgba(122, 31, 31, 0.12), rgba(244, 180, 0, 0.18));
+  border-radius: 999px;
+  display: inline-flex;
+  font-weight: 700;
+  justify-content: center;
+  min-width: 2.5rem;
+  padding: 0.35rem 0.7rem;
+}
+
+.oj-muted {
+  color: var(--oj-muted);
+}
+
+.oj-empty {
+  background: rgba(255, 255, 255, 0.75);
+  border: 1px dashed rgba(122, 31, 31, 0.25);
+  border-radius: 1rem;
+  padding: 2rem;
+  text-align: center;
+}
+
+.oj-upload-box {
+  background: rgba(122, 31, 31, 0.03);
+  border: 1.5px dashed rgba(122, 31, 31, 0.28);
+  border-radius: 1rem;
+  padding: 1rem;
+}
+
+.oj-guide-step {
+  border-left: 4px solid rgba(122, 31, 31, 0.7);
+  padding-left: 1rem;
+}
+
+.oj-profile-banner {
+  background: linear-gradient(135deg, rgba(122, 31, 31, 0.96), rgba(244, 180, 0, 0.82));
+  border-radius: 1.25rem;
+  color: white;
+  overflow: hidden;
+  position: relative;
+}
+
+.oj-profile-banner::after {
+  background: radial-gradient(circle, rgba(255, 255, 255, 0.28) 0%, transparent 60%);
+  content: "";
+  height: 18rem;
+  position: absolute;
+  right: -5rem;
+  top: -5rem;
+  width: 18rem;
+}
+
+.table > :not(caption) > * > * {
+  padding: 0.95rem 0.85rem;
+  vertical-align: middle;
+}
+
+@media (max-width: 991.98px) {
+  .oj-sidebar {
+    position: static;
+  }
+}

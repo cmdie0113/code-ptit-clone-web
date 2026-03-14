@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PTIT Online Judge - Dang nhap</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.css">
+    <link href="./css/style.css" rel="stylesheet">
+  </head>
+  <body>
+    <main class="login-shell">
+      <div class="container-fluid">
+        <div class="row min-vh-100">  
+          <section class="col-12 d-flex align-items-center justify-content-center px-4 py-5">
+            <div class="oj-card p-4 p-lg-5 w-100" style="max-width: 34rem;">
+              <div class="mb-4">
+                <div class="text-uppercase text-secondary fw-semibold small mb-2">Dang nhap</div>
+                <h2 class="mb-2">He thong lap trinh truc tuyen PTIT</h2>
+
+              </div>
+              <div id="login-alert"></div>
+              <div id="session-alert"></div>
+              <form id="login-form" novalidate>
+                <div class="mb-3">
+                  <label class="form-label" for="username">Username</label>
+                  <input class="form-control form-control-lg" id="username" type="text" >
+                </div>
+                <div class="mb-4">
+                  <label class="form-label" for="password">Password</label>
+                  <input class="form-control form-control-lg" id="password" type="password" >
+                </div>
+                <button class="btn btn-dark btn-lg w-100" id="login-submit" type="submit">Dang nhap</button>
+              </form>
+              <div class="mt-4 small oj-muted">
+                account: <strong>student01 / 123456</strong>, <strong>student02 / 123456</strong>.
+              </div>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jqueryui/1.12.1/jquery-ui.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.16.1/umd/popper.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/4.5.0/js/bootstrap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/lodash.js/4.17.19/lodash.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/1.6.2/axios.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/socket.io/4.7.5/socket.io.min.js"></script>
+    <script type="module" src="./js/modules/login.js"></script>
+  </body>
+</html>

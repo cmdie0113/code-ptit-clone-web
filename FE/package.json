@@ -1,0 +1,12 @@
+{
+  "name": "ptit-online-judge-frontend",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Static Bootstrap 4.5.0 frontend for PTIT Online Judge clone",
+  "scripts": {
+    "start": "http-server . -p 8082 -c-1"
+  },
+  "dependencies": {
+    "http-server": "^14.1.1"
+  }
+}

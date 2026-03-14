@@ -1,0 +1,30 @@
+{
+  "name": "ptit-online-judge-backend",
+  "version": "1.0.0",
+  "description": "Mock Online Judge backend for PTIT clone",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/scripts/seed.js",
+    "ensure-seed": "node src/scripts/ensureSeed.js",
+    "update-problems": "node src/scripts/updateProblems.js"
+  },
+  "keywords": [
+    "online-judge",
+    "express",
+    "mock-api"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^4.21.2",
+    "mongoose": "^8.19.1",
+    "morgan": "^1.10.0",
+    "multer": "^2.0.2",
+    "socket.io": "^4.8.1"
+  }
+}
